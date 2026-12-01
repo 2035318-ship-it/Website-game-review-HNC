@@ -1,0 +1,13 @@
+h1{
+    color:#636163;
+}
+
+a:link {
+    color: steelblue
+    text-decoration: none;
+    font-weight: bold;
+}
+
+body {
+    font-family: "Times New Roman", helvetica, serif;
+}
