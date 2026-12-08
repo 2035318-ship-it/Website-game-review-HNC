@@ -1,13 +1,28 @@
 h1{
-    color:#636163;
+    color:#5B4D4D;
+    width: 70%
 }
 
 a:link {
-    color: steelblue
+    color: #0A5999;
     text-decoration: none;
     font-weight: bold;
+    
 }
 
+nav {
+    border-style: double;
+    border-width: 40px;
+    border-color: #800000;
+    border-radius: 90px;
+}
+
+div {
+    width: 200px;
+    margin-left: auto;
+    margin-right: auto;
+}
 body {
     font-family: "Times New Roman", helvetica, serif;
+    
 }
