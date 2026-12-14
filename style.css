@@ -12,13 +12,13 @@ a:link {
 
 nav {
     border-style: double;
-    border-width: 40px;
+    border-width: 4px;
     border-color: #800000;
-    border-radius: 90px;
+    border-radius: 1px;
 }
 
 div {
-    width: 200px;
+    width: 420px;
     margin-left: auto;
     margin-right: auto;
 }
