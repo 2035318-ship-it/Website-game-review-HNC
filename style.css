@@ -14,13 +14,35 @@ nav {
     border-style: double;
     border-width: 4px;
     border-color: #800000;
-    border-radius: 100px;
+    border-radius: 10px;
+    margin:5px;
 }
 
+.navbutton {
+    
+    border-width: 3px;
+    border-style: dashed;
+    border-radius: 1px;
+    border-color: #543434;
+    margin:9px;
+    display: inline-block;
+    
+}
+
+.column {
+    border-width: 3px;
+    border-style: outset;
+    border-radius: 1px;
+    border-color: #332929;
+    margin:1px;
+    width: auto
+    display: inline-block;
+}
 div {
-    width: 420px;
+    width: 555px;
     margin-left: auto;
     margin-right: auto;
+    
 }
 body {
     font-family: "Times New Roman", helvetica, serif;
@@ -28,6 +50,15 @@ body {
 }
 
 main {
-    border-style: solid
-    min-width: 700px;
+    border-style: solid;
+    max-width: 700px;
+}
+
+table {
+    border-style: dotted
+}
+@media (max-width: 767px) {
+    .navbutton {
+        display:block;
+    }
 }
