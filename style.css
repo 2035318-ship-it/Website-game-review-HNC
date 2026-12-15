@@ -4,7 +4,7 @@ h1{
 }
 
 a:link {
-    color: #0A5999;
+    color: #174f7b;
     text-decoration: none;
     font-weight: bold;
     
@@ -16,6 +16,7 @@ nav {
     border-color: #800000;
     border-radius: 10px;
     margin:5px;
+    background-color: #e7e7e7
 }
 
 .navbutton {
@@ -26,6 +27,7 @@ nav {
     border-color: #000000;
     margin:9px;
     display: inline-block;
+    padding: 0
     
 }
 
@@ -37,6 +39,7 @@ nav {
     margin:1px;
     width: auto
     display: inline-block;
+    
 }
 div {
     width: 555px;
@@ -52,6 +55,7 @@ body {
 main {
     border-style: solid;
     max-width: 700px;
+    font-family:"Arial"
 }
 
 table {
