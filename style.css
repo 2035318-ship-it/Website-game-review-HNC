@@ -20,10 +20,10 @@ nav {
 
 .navbutton {
     
-    border-width: 3px;
+    border-width: 2px;
     border-style: dashed;
     border-radius: 1px;
-    border-color: #543434;
+    border-color: #000000;
     margin:9px;
     display: inline-block;
     
